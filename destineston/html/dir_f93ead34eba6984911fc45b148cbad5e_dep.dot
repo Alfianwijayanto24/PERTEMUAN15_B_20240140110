@@ -1,0 +1,12 @@
+digraph "C:/PEMEROGRAMABDASAR/PEMDAS/buat uji coba/sorv"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_4d8fed62ef30c600457c484d181557d4 {
+    graph [ bgcolor="#edf0f7", pencolor="grey25", label="buat uji coba", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_4d8fed62ef30c600457c484d181557d4.html",tooltip=""]
+  dir_f93ead34eba6984911fc45b148cbad5e [label="sorv", fillcolor="#edf0f7", color="grey25", style="filled,bold", URL="dir_f93ead34eba6984911fc45b148cbad5e.html",tooltip=""];
+  }
+}
